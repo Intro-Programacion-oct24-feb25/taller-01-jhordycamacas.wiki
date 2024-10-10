@@ -15,7 +15,11 @@ Los pasos para crear un proyecto en **Neatbeans** son los siguientes:
 ![image](https://github.com/user-attachments/assets/ac661493-3b76-46f5-84b9-d3041f990086)
 
 ## 5. En la siguiente ventana se nombra el proyecto y se selecciona el boton finish : 
-![image](https://github.com/user-attachments/assets/350ec7f7-61b9-4f67-9d39-bb07cb61f7d3)
+![image](https://github.com/user-attachments/assets/be9e8b1f-7486-45df-8465-ac3127a97837)
+
+
+6. Debera aparecer la siguiente ventana con el respectivo nombre del proyecto : 
+
 
 
 

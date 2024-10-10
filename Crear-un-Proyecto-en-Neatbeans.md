@@ -18,7 +18,8 @@ Los pasos para crear un proyecto en **Neatbeans** son los siguientes:
 ![image](https://github.com/user-attachments/assets/be9e8b1f-7486-45df-8465-ac3127a97837)
 
 
-6. Debera aparecer la siguiente ventana con el respectivo nombre del proyecto : 
+## 6. Debera aparecer la siguiente ventana con el respectivo nombre del proyecto : 
+
 
 
 

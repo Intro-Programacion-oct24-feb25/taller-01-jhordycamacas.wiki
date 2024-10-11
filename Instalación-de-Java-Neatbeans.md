@@ -13,8 +13,37 @@ Pasos para la **instalación** de _**Java/Neatbeans**_ :
 ## 4. Seleccionamos _next_ en el cuadro que nos aparecera : 
 ![image](https://github.com/user-attachments/assets/13309f46-d6be-483d-bdc0-8b67e4d0929a)
 
-## 5. En el siguiente apartado en el boton **_"change"_** podremos elegir en que lugar de nuestra portatil o pc se **_guardara_** el archivo, elegimos y danos click en next: 
+## 5. En el siguiente apartado en el boton **_"change"_** podremos elegir en que lugar de nuestra portatil o pc se **_guardara_** el archivo, elegimos y damos click en next: 
 ![image](https://github.com/user-attachments/assets/8f94b3fd-d501-4184-b71f-3b6c77174ad8)
 
-## 6. Finalizada la descarga de Java, procedemos a la instalación del ID, en este caso Neatbeans con el siguiente link **_"https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.1/netbeans-12.1-bin.zip"_** : 
-![image](https://github.com/user-attachments/assets/658f1685-59bc-4a0b-b936-e3709f02de03)
+## 6. Finalizada la descarga de Java, procedemos a la instalación del IDE, en este caso Neatbeans con el siguiente link **_"https://www.apache.org/dyn/closer.lua/netbeans/netbeans-installers/23/Apache-NetBeans-23-bin-windows-x64.exe"_** : 
+![image](https://github.com/user-attachments/assets/203792c3-d6f8-4825-962a-6710e3783486)
+
+
+## 7. Damos click en el primer enlace para descargarlo : 
+![image](https://github.com/user-attachments/assets/e1167028-fefc-40bf-9ca6-1b4f0ae455c3)
+
+
+## 8. una vez descargado abrimos el archivo: 
+![image](https://github.com/user-attachments/assets/91b2ad87-2599-4bb5-8612-1e1859806a40)
+
+## 9. Seleccionamos la opcion _"next"_ : 
+![image](https://github.com/user-attachments/assets/318189b6-f3f2-44bb-b3c8-ce409fac5911)
+
+## 10. En la siguiente opción se mostraran los acuerdos, selecionamos _"I accept"_ y seleccionamos _"next"_ : 
+![image](https://github.com/user-attachments/assets/09abd401-995c-4115-b55d-c4b0eb0ac247)
+
+## 11. En el siguiente apartado se mostrara en el primer apartado donde se instalara Neatbeans y en el segundo apartado la instalación de Java, se verificara que todo este bien y seleccionamos _"next"_ : 
+![image](https://github.com/user-attachments/assets/d14c1b73-e98e-47b9-bf8a-75a2b229da39)
+
+## 12. Seleccionamos la opción _"Install"_ : 
+![image](https://github.com/user-attachments/assets/2a149c09-daeb-434d-af16-af4dddecc676)
+
+
+## 13. Finalmente seleccionamos _"finish"_ lo que nos indica que el programa ya se ha instalado : 
+![image](https://github.com/user-attachments/assets/585a6f53-27af-447d-99b4-f82b9c339220)
+
+
+
+
+
